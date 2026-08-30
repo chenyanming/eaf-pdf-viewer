@@ -2251,7 +2251,7 @@ class PdfViewerWidget(QWidget):
         Get the word under the cursor or selected.
         """
         if self.is_select_mode:
-            content = self.parse_select_char_list()
+            content = self.parse_select_obj_list()
             self.cleanup_select()
             return content
         else:
