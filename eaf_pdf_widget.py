@@ -2287,7 +2287,7 @@ class PdfViewerWidget(QWidget):
         entry = {
             "note": cleaned_sentence,
             "url": self.url,
-            "title": self.current_page_index,
+            "title": self.current_page_index1,
             "body": cleaned_word,
         }
         if word:
